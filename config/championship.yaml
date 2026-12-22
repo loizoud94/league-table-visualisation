@@ -7,6 +7,8 @@ zones:
       cutoff_position: 1
     Guaranteed Promotion:
       cutoff_position: 2
+    Guaranteed Play-Off Semi Finals:
+      cutoff_position: 4
     Guaranteed Play-Offs:
       cutoff_position: 8
     Guaranteed Safety:
@@ -17,6 +19,8 @@ zones:
       position: 1
     Predicted Promotion:
       cutoff_position: 2
+    Predicted Play-Off Semi Finals:
+      cutoff_position: 4
     Predicted Play-Offs:
       cutoff_position: 6
     Predicted Safety:
