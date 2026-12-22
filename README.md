@@ -47,7 +47,7 @@ Predicted outcomes are **not guarantees** and are intended as informed projectio
 
 ## Project structure
 
-``Raw fixture CSVs (`data/**/fixtures_raw/*.csv`) are treated as versioned inputs
+Raw fixture CSVs (`data/**/fixtures_raw/*.csv`) are treated as versioned inputs
 where automatic scraping is not feasible.
 
 ---
